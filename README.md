@@ -6,6 +6,7 @@ FRP Trace Observatory reads published [Fractal Resonance Processor (FRP)](https:
 
 | Scope | Evidence |
 |---|---|
+| Observatory v1.1.0 | [M32 trace qualification release](https://github.com/maximumberlin76-gif/FRP-Trace-Observatory/releases/tag/1.1.0) over [FRP v3.4.0-rc.2](https://doi.org/10.5281/zenodo.24392460). See the [release notes](RELEASE_NOTES_v1_1_0.md) for the qualification run and trace results. |
 | Observatory M26 / FRP v3.4.0-rc.2 candidate | [Run 44696283039, attempt 1](https://github.com/maximumberlin76-gif/FRP-Trace-Observatory/actions/runs/44696283039/attempts/1) at `185417190701ada0c177671302d8e8341d5e052f`. Python 3.12.16. All 691 discovered tests passed. Skips, failures, errors, expected failures and unexpected successes were all zero. |
 | Archived Observatory release | [v1.0.3](https://github.com/maximumberlin76-gif/FRP-Trace-Observatory/releases/tag/v1.0.3), Observatory M22 over FRP M31, including the M30 evidence chain. The release suite passed 655 tests. |
 
@@ -69,4 +70,6 @@ The [historical qualification tables](https://github.com/maximumberlin76-gif/FRP
 
 **Maksym Marnov (Alchimist)** · Berlin, Germany. [Apache License 2.0](LICENSE) · [Attribution](NOTICE.md).
 
-Cite the archived v1.0.3 release using its [version DOI](https://doi.org/10.5281/zenodo.22537600) and [citation metadata](CITATION.cff). The [concept DOI](https://doi.org/10.5281/zenodo.22537599) identifies the Observatory release series.
+For results obtained with Observatory v1.1.0 (M26, FRP M32), cite the [v1.1.0 version DOI](https://doi.org/10.5281/zenodo.24393615). The repository provides the corresponding [citation metadata](CITATION.cff).
+
+For results obtained with Observatory v1.0.3 (M22, FRP M31), cite the [v1.0.3 version DOI](https://doi.org/10.5281/zenodo.22537600). The [concept DOI](https://doi.org/10.5281/zenodo.22537599) identifies the Observatory release series.
